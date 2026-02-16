@@ -1,0 +1,6 @@
+PyQt6
+Pillow
+rembg
+opencv-python
+numpy
+onnxruntime
